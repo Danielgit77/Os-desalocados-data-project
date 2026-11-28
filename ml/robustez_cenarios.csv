@@ -1,0 +1,7 @@
+cenario,prevalencia,auc_holdout,f1_holdout,recall_top20_holdout,auc_cv,auc_cv_dp,f1_cv,recall_top20_cv
+Base principal (premissas originais),0.057,0.752,0.218,0.481,0.718,0.046,0.226,0.473
+Sinais fracos,0.053,0.658,0.17,0.369,0.668,0.033,0.178,0.395
+Sinais fortes,0.054,0.801,0.337,0.624,0.764,0.027,0.284,0.546
+70% das saídas abruptas,0.057,0.684,0.173,0.432,0.64,0.033,0.167,0.397
+15% das saídas abruptas,0.057,0.798,0.255,0.605,0.769,0.026,0.275,0.579
+Sem sinal de inadimplência,0.052,0.584,0.098,0.247,0.59,0.034,0.115,0.259
