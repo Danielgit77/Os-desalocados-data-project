@@ -1,0 +1,6 @@
+métrica,meta,obtido
+"ROC-AUC (validação cruzada, Regressão Logística ajustado)","≥ 0,70",0.710 ± 0.063
+"ROC-AUC (teste final, IC 95%)","≥ 0,70",0.752 (0.69–0.81)
+F1 da classe churn (teste final),"≥ 0,60",0.218
+Recall nos 20% de maior risco (teste final),(complementar),0.481
+Silhouette do clustering,"≥ 0,25",0.233

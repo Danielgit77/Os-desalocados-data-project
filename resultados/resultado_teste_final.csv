@@ -1,0 +1,2 @@
+roc_auc,pr_auc,f1,precision,recall,bal_acc,recall_top20,modelo,limiar,auc_ic95,linhas,cancelamentos
+0.752,0.168,0.218,0.182,0.272,0.603,0.481,Regressão Logística,0.72,0.69–0.81,1586,81

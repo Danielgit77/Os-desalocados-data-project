@@ -1,0 +1,5 @@
+modelo,iteracoes,cv_auc,cv_sd,cv_se,params,campeao
+Árvore de Decisão,15,0.6709411651825985,0.043288170643448254,0.019359058436072222,"{""min_samples_leaf"": 10, ""max_depth"": 2, ""ccp_alpha"": 0.001}",False
+Regressão Logística,15,0.710049099369992,0.0625281925850564,0.02796345782607688,"{""C"": 0.009695862235428277, ""class_weight"": ""balanced""}",True
+Random Forest,20,0.7015956829834401,0.057423639806930736,0.025680632424752003,"{""n_estimators"": 400, ""min_samples_leaf"": 80, ""max_features"": ""sqrt"", ""max_depth"": 3, ""class_weight"": ""balanced_subsample""}",False
+Gradient Boosting,20,0.7053487909454578,0.058365628671031226,0.026101902651587305,"{""subsample"": 0.8, ""n_estimators"": 50, ""min_samples_leaf"": 40, ""max_depth"": 2, ""learning_rate"": 0.02}",False
